@@ -1,0 +1,17 @@
+.bordapreta{border: 1px solid black;}
+.bordaazul{border: 1px solid blue;}
+.bordavermelha{border: 1px solid red;}
+
+
+#mulher{background: url(../img/capa-mulher.png) no-repeat; min-width: 426px; height: 518px;}
+
+@media(max-width:768px){
+    #mulher{
+        background:none;
+        width:none;
+        height: none;
+    }}
+
+.SO:hover i{color:black !important;}
+.RS:hover i{color: white !important;}
+

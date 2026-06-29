@@ -1,0 +1,143 @@
+*{margin: 0px;
+padding:0px;}
+
+body{font-size: 1em; font-family:"Trebuchet MS","Helvetica","sans-serif";background:url(imagens/fundo.png) repeat-x}
+#conteudo{width:750px; height:100%; margin:0px auto 1px auto; background:url(imagens/detalhe-topo.png)no-repeat right top }
+
+#menu{height: 150px; padding-top:25px}
+#principal{min-height: 653px; margin-top: 70px; height:auto;}
+
+#menu ul{list-style: none; float:left; margin-top:25px}
+
+#menu a{text-decoration: none; color:white;font-size:0.9em}
+#menu ul a:hover{color:rgb(73, 72, 72)}
+
+
+#menu ul li{float:left; background:#aa0030 url(imagens/divisor.png)no-repeat right; padding:7.2px 21.6px; line-height:30px; text-align: center;}
+
+#Home #conteudo #menu .home, 
+#Brasil #conteudo #menu .brasil,
+#Internacional #conteudo #menu .internacional,
+#Economia #conteudo #menu .economia,
+#Saude #conteudo #menu .saude,
+#Ciencia #conteudo #menu .ciencia,
+#Fotos #conteudo #menu .fotos{background: #d20740; color:white}
+
+#rodape{padding: 20px; background-color: #294C71;}
+#rodape div{width:750px; color:white; height: 18.67px; margin-left: auto; margin-right: auto;}
+
+.clear{clear:both}
+
+.lateral{height:513px; display:inline}
+#entrevistas{width:170px;height: 342px; padding:5px;}
+#news{width:170px; height:117.5px; margin:10px 0;padding:5px}
+.postagens{width:555px; height: 653px;display:inline; }
+
+.caixa{float:left;}
+
+.new{width:250px; height: 312px; padding:5px; float:left; margin:0px 0 10px 10px;background:url(imagens/fundo-caixa.png);}
+
+.tema{height: 19px; width:auto; background-color:  #294C71;color:white;padding:5px; font-weight: bold;}
+#news{background:url(imagens/fundo-caixa.png); height:auto}
+#entrevistas{background:url(imagens/fundo-caixa.png);height: auto;}
+
+.entrevistados{ margin-top:5px}
+
+.entrevistados ul li{line-height:30px; width:154; background-color: white; padding:3px;list-style:none;}
+
+.entrevistados a{text-decoration: none; color: black; font-size:0.9em}
+.entrevistados a:hover{color:rgb(143, 143, 143); background: url(imagens/marcador.png)no-repeat left; padding-left:20px;}
+
+
+input.email{padding:5px; line-height: 16px;; width:135px}
+
+#news form{background: white; padding:5px; margin-top:5px}
+
+input.submit{height:30px; width: auto; padding:5px; background: #aa0030; color:white;}
+
+.new{height:auto; }
+.all{height:255px; margin-top: 5px;padding:5px; background-color: white;}
+
+.tema2{padding:3px;color: white; background-color: #d20740; text-transform:uppercase; display:inline;font-weight:normal; font-size:0.8em}
+
+.postA img, .postB img{width:100%; border: 3px solid rgb(207, 205, 205)}
+.postA a, .postB a, .postE a{color:#aa0030}
+
+.tema3{padding:3px; background-color: #d20740; text-transform:uppercase; display:inline;font-weight:normal; font-size:0.8em}
+
+.postC img, .postD img{width:80px;float:left; padding-right: 5px;}
+
+.tema4{color:rgb(62, 122, 185);text-transform:uppercase; font-weight:bold; font-size:0.8em; position: relative; bottom:2px}
+
+
+
+.texto{font-size:0.63em; color:black;font-weight: bold;}
+
+.postC a, .postD a{text-decoration: none;display:block;padding:5px;border-bottom: 1px solid rgb(197, 197, 197);}
+
+.postC a>div, .postD a>div{height:3.33em}
+
+.cont1{clear:bottom}
+
+.esquerda{float:left}
+
+.postC a:hover, .postD a:hover{background-color: #e7e6e6;}
+
+
+
+
+
+#Brasil .postagens .new{width:100%;}
+
+#Brasil .postA img{width: 524px;}
+
+#Brasil .postA, .postC{height:auto;}
+
+#Brasil .postagens{ height:auto}
+
+
+
+
+#Fotos .postagens .new{width:100%;}
+
+#Fotos .postA, .postC{height:auto}
+
+#Fotos .postagens{height:auto; float:none}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

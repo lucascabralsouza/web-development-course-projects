@@ -1,0 +1,84 @@
+
+
+body{
+    background: #f4f2ec url(img/fundo.png) repeat-x;   
+    font: 12px "Lucida Grande", "Lucida Sans Unicode", Arial, sans-serif;
+    margin:0px;
+
+
+
+}
+
+#container{width: 1080px; margin: 0 auto;}
+
+
+/* 1.CABEÇA */
+
+header{height: 55px; padding: 15px 0px;}
+/*1.1 Logo */
+#logo{text-indent: -9999px;
+    background: url(img/logo.png) no-repeat; 
+}
+
+/*1.2 Menu */
+
+nav{float:right; width: 50%; position:relative; bottom:70px; height: 35px; right: 50px; font-size: 1.0; }
+nav ul{list-style:none; display: flex; flex-direction: row; justify-content: space-between; }
+nav li a{text-transform: uppercase; text-decoration: none; color:rgb(175, 103, 10); display:block; height: 100%;} 
+nav a:hover{color: rgb(34,113,21, 1.0); border-bottom: 1px solid gray;}
+.clear{clear:both;}
+
+
+/* 2.PRINCIPAL   */
+
+#principal{position: relative; bottom:33px;}
+
+/* 2.1  Conteudo*/
+#conteudo{  width: 710px; margin-bottom:20px; float:left;
+}
+#conteudo h3{text-transform:uppercase; color:#227115; font-size: 1em;}
+
+
+#conteudo section article{width: 310px; height: auto;}
+
+#mapa, #historia, #video, #exposições{float:left;}
+#video, #exposições{margin-left: 25px;}
+#mapa, #historia{margin-left: 37px;}
+#exposições, #historia{margin-top: 15px; }
+
+iframe{width:100%;height: 174.45px;}
+
+
+#exposições a, #historia a{text-decoration: none; color: #af670a;}
+#exposições a:hover, #historia a:hover{color: #227115;}
+
+/* 2.2 Barra lateral */
+aside{width: 350px; margin-bottom: 20px; float:right;}
+aside h3{color: #86521a;text-transform: uppercase;}
+
+/* 2.2.1 Visita */
+
+#visita{padding: 10px 27px 27px 27px; background: #cdc8b1} 
+#data{ width:80px; height: 20px; padding: 1px 2px;}
+#data:hover, #quant:hover{border:1px solid black; border-radius: 5px; font-weight: bold;}
+input.botao_verificar{background-color: #9b9271;font-size:1.2em; color: white; width:100%; height: 48px;}
+#quant{width:30px; line-height: 20px;}
+
+
+/* 2.2.2 Galeria */
+
+#galeria img{background: url(img/fundo-foto.png) no-repeat; background-position: center; width:93px; height: 93px; float:left; padding: 15px; margin: 11px;}   
+#galeria{background-color: #ebe7dd; padding: 10px 27px 27px 27px;}
+
+
+
+/* 2.3 Rodape */
+footer{padding:20px 0 30px 0; margin: px 0 0 0; width:100%; display:inline-block; background: url(img/fundo-rodape.png) no-repeat; background-position: top;}
+
+#links ul{list-style: none; display:flex; flex-direction: row; justify-content: space-between; width:40%; margin: 0 auto 0 auto; }
+
+#links a, #direitos a{text-decoration: none; color: #af670a;}
+#links a:hover, #direitos a:hover{color: #227115;}
+
+
+#direitos ul{list-style: none; display:flex; flex-direction: row; justify-content: space-between; width:30%; margin: 10px auto 0 auto;}
